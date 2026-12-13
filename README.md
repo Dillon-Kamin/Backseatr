@@ -26,7 +26,11 @@ Snapshots are saved locally and are not filtered of personal data. Depending on 
 
 ## Files
 
-All Java files are in `com.dilbodius.backseatr`.
+All RAG files (setup and server) are in the RAG directory with their own README from the Author's repo. My addition is the server and some minor fixes to make it work with my setup. (source repo: https://github.com/Ludwilton/OSRS-wiki-RAG)
+
+All data and training scripts (and some result figures) are located in the data directory with their own README explaining the different functions. 
+
+All Java files for the plugin itself are in `com.dilbodius.backseatr`.
 
 | File | What it does |
 |---|---|
